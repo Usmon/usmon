@@ -10,9 +10,12 @@
 - 🔴 Caching with **Redis** / **Memcached** for high-performance applications.
 - 📨 Using **RabbitMQ** / **Kafka** for message brokering and async systems.
 - ⚡ Confident with **JavaScript** for building dynamic and interactive applications.
-- 🌐 DevOps skills — server provisioning, CI/CD pipelines, monitoring.
+- ☁️ Cloud infrastructure with **AWS** / **Google Cloud**.
+- 🌐 DevOps skills — server provisioning, CI/CD pipelines, **Ansible** / **Terraform**.
+- 📊 Monitoring with **Grafana** / **Prometheus**.
 - 🐳 Containerizing applications with **Docker**.
 - ☸️ **Kubernetes** — setting up and managing production-grade clusters (kubeadm & cloud).
+- 🗄️ Object storage with **MinIO** (S3-compatible).
 - 📹 **Video Streaming** — IPTV, HLS, RTMP, media server solutions (FFmpeg).
 - ☎️ **IP Telephony & Real-time Communication** — Asterisk-based call center solutions.
 - 📍 Based in Urgench, Khorezm, Uzbekistan 🇺🇿
