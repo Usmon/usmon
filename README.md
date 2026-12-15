@@ -13,6 +13,7 @@
 - 🌐 DevOps skills — server provisioning, CI/CD pipelines, monitoring.
 - 🐳 Containerizing applications with **Docker**.
 - ☸️ **Kubernetes** — setting up and managing production-grade clusters (kubeadm & cloud).
+- 📹 **Flussonic** — video streaming, IPTV, and media server solutions.
 - ☎️ **IP Telephony & Real-time Communication** — Asterisk-based call center solutions.
 - 📍 Based in Urgench, Khorezm, Uzbekistan 🇺🇿
 - 🌱 Always learning new technologies and open to collaboration.
@@ -52,8 +53,9 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
 </p>
 
-### IP Telephony
+### Streaming & Telephony
 <p>
+  <img src="./assets/flussonic.png" alt="Flussonic" width="40" height="40"/>
   <img src="./assets/asterisk.svg" alt="Asterisk" width="40" height="40"/>
 </p>
 
